@@ -2,6 +2,6 @@
 pytest==9.2.0
 pytest-cov==7.1.0
 httpx==0.29.0
-ruff==0.15.1
+ruff==0.17.6
 pip-audit==2.9.0
 bandit==1.8.6

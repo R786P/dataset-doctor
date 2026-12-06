@@ -7,7 +7,7 @@ name = "dataset-doctor"
 version = "1.0.0"
 description = "Audit a CSV for missing values, duplicates, PII, leakage and ML readiness."
 readme = "README.md"
-requires-python = ">=3.11"
+requires-python = ">=3.12"
 license = { text = "MIT" }
 authors = [{ name = "Rahul Bunker", email = "R786P@users.noreply.github.com" }]
 keywords = ["csv", "data-quality", "pii", "ml-readiness", "fastapi", "pandas"]
@@ -19,7 +19,6 @@ classifiers = [
   "License :: OSI Approved :: MIT License",
   "Operating System :: OS Independent",
   "Programming Language :: Python :: 3",
-  "Programming Language :: Python :: 3.11",
   "Programming Language :: Python :: 3.12",
   "Programming Language :: Python :: 3.13",
   "Topic :: Scientific/Engineering :: Information Analysis",
@@ -80,7 +79,7 @@ exclude_lines = [
 
 [tool.ruff]
 line-length = 100
-target-version = "py311"
+target-version = "py312"
 
 [tool.ruff.lint]
 select = ["E", "F", "I", "B", "UP", "S", "C4", "SIM"]

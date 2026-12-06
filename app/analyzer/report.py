@@ -2,7 +2,7 @@
 
 from __future__ import annotations
 
-from datetime import datetime, timezone
+from datetime import UTC, datetime
 from pathlib import Path
 
 from app.analyzer.loader import LoadedCsv
@@ -63,7 +63,7 @@ def build_report(
 
     return DatasetReport(
         filename=Path(filename or "upload.csv").name,
-        generated_at=datetime.now(timezone.utc).isoformat(timespec="seconds"),
+        generated_at=datetime.now(UTC).isoformat(timespec="seconds"),
         rows=len(frame),
         columns=len(frame.columns),
         memory_bytes=int(frame.memory_usage(deep=True).sum()),

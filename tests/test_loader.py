@@ -29,7 +29,7 @@ def test_detects_tab_delimiter() -> None:
 
 
 def test_strips_bom() -> None:
-    loaded = load_csv_bytes("\ufeffname,value\nA,1\n".encode("utf-8"))
+    loaded = load_csv_bytes("\ufeffname,value\nA,1\n".encode())
     assert list(loaded.frame.columns) == ["name", "value"]
     assert loaded.encoding == "utf-8-sig"
 

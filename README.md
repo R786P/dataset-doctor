@@ -184,7 +184,7 @@ ruff check .
 ruff format --check .
 ```
 
-The suite covers the loader (encodings, delimiters, limits, header repair), PII patterns and masking, statistics, scoring, leakage, recommendations, HTML rendering, the CLI and every HTTP route. CI runs tests on Python 3.11 and 3.13, a dependency audit, a Bandit scan, CodeQL and a Docker build.
+The suite covers the loader (encodings, delimiters, limits, header repair), PII patterns and masking, statistics, scoring, leakage, recommendations, HTML rendering, the CLI and every HTTP route. CI runs tests on Python 3.12 and 3.13, a dependency audit, a Bandit scan, CodeQL and a Docker build.
 
 ## Limitations
 

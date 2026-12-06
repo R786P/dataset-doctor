@@ -144,9 +144,3 @@ async def download_sample(slug: str) -> FileResponse:
 @app.get("/api/sample/{slug}")
 async def download_sample_api(slug: str) -> FileResponse:
     return await download_sample(slug)
-
-
-if __name__ == "__main__":  # pragma: no cover
-    import uvicorn
-
-    uvicorn.run("app.main:app", host="0.0.0.0", port=8000, reload=False)  # noqa: S104

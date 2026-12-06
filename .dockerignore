@@ -15,4 +15,3 @@ build
 *.egg-info
 tests
 docs
-sample_data
