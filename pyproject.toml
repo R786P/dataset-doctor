@@ -88,3 +88,4 @@ ignore = ["S101", "B008"]
 
 [tool.ruff.lint.per-file-ignores]
 "tests/*" = ["S105", "S106"]
+"scripts/build_demo.py" = ["E402", "E501"]

@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: dataset-doctor
+    runtime: docker
+    plan: free
+    region: singapore
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /health
+    envVars:
+      - key: MAX_UPLOAD_MB
+        value: "5"
+      - key: MAX_ROWS
+        value: "50000"
+      - key: MAX_COLUMNS
+        value: "200"
+      - key: ALLOWED_ORIGINS
+        value: ""

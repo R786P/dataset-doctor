@@ -4,7 +4,10 @@
 
 Uploads are parsed **in memory**, PII is **masked in reports**, and there is **no external AI API** — so the same code works offline, in CI and on a free-tier host.
 
+> **Live report demo:** <https://r786p.github.io/dataset-doctor/> — real analyzer output for the bundled samples. Uploads need the FastAPI app (run locally or use the Render button below).
+
 [![CI](https://github.com/R786P/dataset-doctor/actions/workflows/ci.yml/badge.svg)](https://github.com/R786P/dataset-doctor/actions/workflows/ci.yml)
+[![Live demo](https://img.shields.io/badge/demo-GitHub%20Pages-1d4ed8)](https://r786p.github.io/dataset-doctor/)
 [![CodeQL](https://github.com/R786P/dataset-doctor/actions/workflows/codeql.yml/badge.svg)](https://github.com/R786P/dataset-doctor/actions/workflows/codeql.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](pyproject.toml)
@@ -51,6 +54,8 @@ uvicorn app.main:app --reload
 ```
 
 Open <http://localhost:8000>, upload a CSV and optionally type a target column name.
+
+Want a hosted upload form? [![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/R786P/dataset-doctor) — the blueprint in [`render.yaml`](render.yaml) sets the Docker runtime and health check.
 
 On Termux or any small device, `pip install -r requirements.txt` is enough for the core app.
 
@@ -147,7 +152,7 @@ app/
 
 The analyser is pure Python: `bytes → LoadedCsv → profiles → DatasetReport`. The web layer and the CLI share the exact same pipeline, so a report generated in CI is byte-for-byte the same logic as the browser.
 
-More detail: [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md).
+More detail: [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md). Deployment options are in [`docs/DEPLOYMENT.md`](docs/DEPLOYMENT.md).
 
 ## Configuration
 
