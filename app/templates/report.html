@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="DatasetDoctor report for {{ report.filename }}">
+  <title>Report · {{ report.filename }} · DatasetDoctor</title>
+  <style>{{ css|safe }}</style>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="/">
+      <span class="brand-mark" aria-hidden="true">DD</span>
+      <span>DatasetDoctor</span>
+    </a>
+    <nav class="nav">
+      <a href="/">New audit</a>
+      <span class="pill">{{ report.grade }} · {{ report.score }}/100</span>
+    </nav>
+  </header>
+
+  <main class="shell report-shell">
+    <section class="report-hero">
+      <div>
+        <p class="eyebrow">Audit report</p>
+        <h1>{{ report.filename }}</h1>
+        <p class="muted">
+          {{ report.rows|commafy }} rows · {{ report.columns }} columns ·
+          {{ report.memory_bytes|human_bytes }} in memory ·
+          generated {{ report.generated_at }}
+        </p>
+        <div class="report-meta">
+          <span class="pill">encoding: {{ report.encoding }}</span>
+          <span class="pill">delimiter: {{ report.delimiter }}</span>
+          {% if report.target %}<span class="pill">target: {{ report.target.name }}</span>{% endif %}
+        </div>
+      </div>
+      <div class="score-wrap">
+        <div class="score-ring {{ report.score|score_class }}" style="--score: {{ report.score }}">
+          <div class="score-inner">
+            <strong>{{ report.score }}</strong>
+            <span>/ 100</span>
+          </div>
+        </div>
+        <div class="score-caption">
+          <strong>Grade {{ report.grade }}</strong>
+          <span>ML readiness</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="stat-grid">
+      <article class="stat">
+        <span>Rows</span>
+        <strong>{{ report.rows|commafy }}</strong>
+      </article>
+      <article class="stat">
+        <span>Columns</span>
+        <strong>{{ report.columns }}</strong>
+      </article>
+      <article class="stat">
+        <span>Missing cells</span>
+        <strong>{{ report.total_missing_pct }}%</strong>
+      </article>
+      <article class="stat">
+        <span>Duplicate rows</span>
+        <strong>{{ report.duplicate_rows|commafy }}</strong>
+      </article>
+      <article class="stat">
+        <span>PII columns</span>
+        <strong>{{ report.pii_columns|length }}</strong>
+      </article>
+      <article class="stat">
+        <span>Warnings</span>
+        <strong>{{ report.warnings|length }}</strong>
+      </article>
+    </section>
+
+    <section class="section">
+      <div class="section-heading">
+        <h2>Priority actions</h2>
+        <p>Ordered by impact. Fix critical items before training.</p>
+      </div>
+      <div class="recommendations">
+        {% for item in report.recommendations %}
+        <article class="recommendation {{ item.severity }}">
+          <div class="recommendation-top">
+            <span class="severity">{{ item.severity }}</span>
+            <h3>{{ item.title }}</h3>
+          </div>
+          <p>{{ item.detail }}</p>
+          <p class="action"><strong>Action:</strong> {{ item.action }}</p>
+        </article>
+        {% endfor %}
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-heading">
+        <h2>Score breakdown</h2>
+        <p>Weighted view of the five readiness dimensions.</p>
+      </div>
+      <div class="bars">
+        {% for label, value in report.breakdown.items() %}
+        <div class="bar-row">
+          <span>{{ label }}</span>
+          <div class="bar"><span style="width: {{ value }}%"></span></div>
+          <strong>{{ value }}</strong>
+        </div>
+        {% endfor %}
+      </div>
+    </section>
+
+    {% if report.target %}
+    <section class="section">
+      <div class="section-heading">
+        <h2>Target: {{ report.target.name }}</h2>
+        <p>{{ report.target.kind|capitalize }} target · {{ report.target.unique }} unique values · {{ report.target.missing }} missing</p>
+      </div>
+      {% if report.target.kind == "classification" %}
+      <div class="stat-grid compact">
+        <article class="stat"><span>Imbalance ratio</span><strong>{{ report.target.imbalance_ratio if report.target.imbalance_ratio is not none else "—" }}×</strong></article>
+        <article class="stat"><span>Majority class</span><strong>{{ report.target.majority_pct if report.target.majority_pct is not none else "—" }}%</strong></article>
+        <article class="stat"><span>Baseline accuracy</span><strong>{{ "%.1f"|format((report.target.baseline_accuracy or 0) * 100) }}%</strong></article>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Class</th><th>Count</th><th>Share</th></tr></thead>
+          <tbody>
+            {% for row in report.target.classes %}
+            <tr><td>{{ row.label }}</td><td>{{ row.count|commafy }}</td><td>{{ row.pct }}%</td></tr>
+            {% endfor %}
+          </tbody>
+        </table>
+      </div>
+      {% else %}
+      <div class="stat-grid compact">
+        <article class="stat"><span>Mean</span><strong>{{ report.target.mean if report.target.mean is not none else "—" }}</strong></article>
+        <article class="stat"><span>Std dev</span><strong>{{ report.target.std if report.target.std is not none else "—" }}</strong></article>
+        <article class="stat"><span>Minimum</span><strong>{{ report.target.minimum if report.target.minimum is not none else "—" }}</strong></article>
+        <article class="stat"><span>Maximum</span><strong>{{ report.target.maximum if report.target.maximum is not none else "—" }}</strong></article>
+      </div>
+      {% endif %}
+    </section>
+    {% endif %}
+
+    <section class="section">
+      <div class="section-heading">
+        <h2>Columns</h2>
+        <p>PII samples are masked. Use the JSON API for the full machine-readable profile.</p>
+      </div>
+      <div class="table-wrap">
+        <table class="columns-table">
+          <thead>
+            <tr>
+              <th>Column</th><th>Type</th><th>Missing</th><th>Unique</th>
+              <th>Flags</th><th>Sample values</th>
+            </tr>
+          </thead>
+          <tbody>
+            {% for profile in report.column_profiles %}
+            <tr>
+              <td><strong>{{ profile.name }}</strong><br><span class="dtype">{{ profile.dtype }}</span></td>
+              <td><span class="kind">{{ profile.kind }}</span></td>
+              <td>{{ profile.missing_pct }}% <span class="muted">({{ profile.missing }})</span></td>
+              <td>{{ profile.unique }} <span class="muted">({{ profile.unique_pct }}%)</span></td>
+              <td class="flags">
+                {% if profile.is_constant %}<span class="flag">constant</span>{% endif %}
+                {% if profile.is_high_cardinality %}<span class="flag">high card</span>{% endif %}
+                {% if profile.is_id_like %}<span class="flag">ID-like</span>{% endif %}
+                {% if profile.pii_types %}<span class="flag danger">PII: {{ profile.pii_types|join(", ") }}</span>{% endif %}
+                {% if profile.formula_risk %}<span class="flag danger">formula ×{{ profile.formula_risk }}</span>{% endif %}
+                {% if profile.outlier_count %}<span class="flag">outliers ×{{ profile.outlier_count }}</span>{% endif %}
+              </td>
+              <td class="samples">{{ profile.sample|join(", ") }}</td>
+            </tr>
+            {% endfor %}
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    {% if report.correlations %}
+    <section class="section">
+      <div class="section-heading">
+        <h2>Highly correlated features</h2>
+        <p>Absolute Pearson correlation at or above the configured threshold.</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Feature A</th><th>Feature B</th><th>|r|</th></tr></thead>
+          <tbody>
+            {% for item in report.correlations %}
+            <tr><td>{{ item.left }}</td><td>{{ item.right }}</td><td>{{ item.value }}</td></tr>
+            {% endfor %}
+          </tbody>
+        </table>
+      </div>
+    </section>
+    {% endif %}
+
+    {% if report.warnings %}
+    <section class="section">
+      <div class="section-heading">
+        <h2>Parser notes</h2>
+        <p>Things DatasetDoctor repaired or wants you to know about the file itself.</p>
+      </div>
+      <ul class="notes">
+        {% for warning in report.warnings %}<li>{{ warning }}</li>{% endfor %}
+      </ul>
+    </section>
+    {% endif %}
+
+    <div class="report-actions">
+      <a class="button" href="/">Audit another CSV</a>
+      <span class="muted">No upload was stored. Refresh-safe link not created.</span>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <span>DatasetDoctor · {{ report.filename }}</span>
+    <span>MIT licensed</span>
+  </footer>
+</body>
+</html>

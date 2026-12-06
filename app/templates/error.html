@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Error · DatasetDoctor</title>
+  <style>{{ css|safe }}</style>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="/"><span class="brand-mark">DD</span><span>DatasetDoctor</span></a>
+    <nav class="nav"><a href="/">New audit</a></nav>
+  </header>
+  <main class="shell narrow">
+    <section class="error-card">
+      <p class="eyebrow">Could not analyse file</p>
+      <h1>{{ status }}</h1>
+      <p>{{ message }}</p>
+      <a class="button" href="/">Try another CSV</a>
+    </section>
+  </main>
+</body>
+</html>

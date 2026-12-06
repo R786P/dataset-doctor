@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="DatasetDoctor audits a CSV for missing values, duplicates, PII, leakage and ML readiness.">
+  <title>DatasetDoctor — CSV quality &amp; ML readiness audit</title>
+  <style>{{ css|safe }}</style>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="/">
+      <span class="brand-mark" aria-hidden="true">DD</span>
+      <span>DatasetDoctor</span>
+    </a>
+    <nav class="nav">
+      <a href="https://github.com/R786P/dataset-doctor">GitHub</a>
+      <span class="pill">v{{ version }}</span>
+    </nav>
+  </header>
+
+  <main class="shell">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">CSV quality · privacy · ML readiness</p>
+        <h1>Know if your data is ready <span>before</span> you train.</h1>
+        <p class="lede">
+          Upload a CSV and get a clear audit: missing values, duplicates, outliers,
+          personal data, target leakage, class imbalance and a readiness score.
+          Files are analysed in memory and never stored.
+        </p>
+        <ul class="hero-points">
+          <li>No sign-up, no external AI API</li>
+          <li>PII is masked in the report</li>
+          <li>Works with messy real-world CSVs</li>
+        </ul>
+      </div>
+
+      <div class="upload-card">
+        <h2>Run an audit</h2>
+        <form action="/analyze" method="post" enctype="multipart/form-data" class="upload-form">
+          <label class="dropzone" for="file">
+            <span class="drop-icon" aria-hidden="true">↑</span>
+            <strong>Choose a CSV file</strong>
+            <span>or drop it here · max {{ max_upload_mb }} MB</span>
+            <input id="file" name="file" type="file" accept=".csv,.tsv,.txt,text/csv" required>
+          </label>
+          <label class="field">
+            <span>Target column <em>(optional)</em></span>
+            <input name="target" type="text" placeholder="e.g. churn, price, fraud" autocomplete="off">
+          </label>
+          <button type="submit" class="button">Analyse dataset</button>
+        </form>
+        <p class="fine-print">The upload is parsed in memory. Nothing is written to disk or sent to a third party.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-heading">
+        <h2>Try a sample</h2>
+        <p>Small, deliberately realistic files to see the report.</p>
+      </div>
+      <div class="sample-grid">
+        {% for sample in samples %}
+        <a class="sample-card" href="/sample/{{ sample.slug }}">
+          <span class="sample-icon" aria-hidden="true">CSV</span>
+          <strong>{{ sample.name }}</strong>
+          <span>{{ sample.description }}</span>
+          <span class="sample-link">Download →</span>
+        </a>
+        {% endfor %}
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-heading">
+        <h2>What gets checked</h2>
+        <p>Practical checks that catch expensive mistakes early.</p>
+      </div>
+      <div class="feature-grid">
+        <article class="feature">
+          <span class="feature-icon">01</span>
+          <h3>Completeness</h3>
+          <p>Missing cells, empty columns, duplicate rows and constant features.</p>
+        </article>
+        <article class="feature">
+          <span class="feature-icon">02</span>
+          <h3>Leakage</h3>
+          <p>ID-like fields, target-derived names and near-perfect correlations.</p>
+        </article>
+        <article class="feature">
+          <span class="feature-icon">03</span>
+          <h3>Privacy</h3>
+          <p>Emails, phone numbers, government IDs, cards and IP addresses — masked.</p>
+        </article>
+        <article class="feature">
+          <span class="feature-icon">04</span>
+          <h3>ML readiness</h3>
+          <p>Target balance, baseline accuracy, outliers and a 0–100 score.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section api-section">
+      <div>
+        <p class="eyebrow">For scripts and CI</p>
+        <h2>Same audit, JSON API</h2>
+        <p class="lede">Run it locally or from a pipeline. The response includes every column profile and recommendation.</p>
+      </div>
+      <pre class="code"><code>curl -X POST http://localhost:8000/api/analyze \
+  -F "file=@data.csv" \
+  -F "target=churn"</code></pre>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>DatasetDoctor · built for data teams that ship.</span>
+    <span>MIT licensed</span>
+  </footer>
+</body>
+</html>

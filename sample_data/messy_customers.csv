@@ -1,0 +1,189 @@
+customer_id,full_name,email,phone,city,age,tenure_months,monthly_charges,contract_type,support_calls,churn,region,notes,ticket_id
+C0024,Aditya Gupta,user24@example.com,9652955706,Pune,47,,34.09,Month-to-month,4,Yes,North,"=HYPERLINK(""http://example.com"",""click"")",T00024
+C0059,Arjun Reddy,user59@example.com,9416960306,Delhi,32,32,85.46,Two year,5,Yes,North,"=HYPERLINK(""http://example.com"",""click"")",T00059
+C0016,Vivaan Patel,user16@example.com,9179512774,Kochi,63,12,116.76,One year,5,Yes,North,requested callback,T00016
+C0136,Vivaan Verma,user136@example.com,9817411121,Lucknow,44,30,104.08,Two year,6,Yes,North,"=HYPERLINK(""http://example.com"",""click"")",T00136
+C0077,Meera Khan,user77@example.com,9842716738,Surat,68,69,111.44,Month-to-month,3,Yes,North,escalated,T00077
+C0119,Vivaan Sharma,user119@example.com,9594989531,Mumbai,54,51,58.27,One year,2,Yes,North,requested callback,T00119
+C0124,Arjun Joshi,user124@example.com,9252581172,Jaipur,69,64,37.56,Month-to-month,1,No,North,,T00124
+C0137,Arjun Iyer,user137@example.com,9611382735,Indore,,5,110.05,Two year,9,No,North,"=HYPERLINK(""http://example.com"",""click"")",T00137
+C0062,Rohan Bose,user62@example.com,9116891857,Mumbai,44,,47.47,One year,0,Yes,North,"=HYPERLINK(""http://example.com"",""click"")",T00062
+C0007,Meera Khan,user7@example.com,9121833792,Surat,20,48,21.62,Month-to-month,5,Yes,North,,T00007
+C0154,Aditya Iyer,user154@example.com,9467938988,Surat,75,59,106.24,Month-to-month,1,Yes,North,called twice,T00154
+C0180,Ananya Iyer,user180@example.com,9909165341,Mumbai,46,,93.95,Month-to-month,8,Yes,North,requested callback,T00180
+C0071,Vivaan Joshi,user71@example.com,9742144634,Lucknow,18,50,92.48,Two year,3,Yes,North,"=HYPERLINK(""http://example.com"",""click"")",T00071
+C0001,Arjun Bose,user1@example.com,9595725097,Indore,50,21,100.13,Month-to-month,4,No,North,requested callback,T00001
+C0035,Ananya Verma,user35@example.com,9715766024,Surat,43,19,48.76,Two year,1,Yes,North,requested callback,T00035
+C0150,Aarav Joshi,user150@example.com,9533897383,Lucknow,64,,49.56,One year,6,,North,escalated,T00150
+C0158,Ishaan Reddy,user158@example.com,9837424573,Delhi,75,25,110.69,One year,0,Yes,North,called twice,T00158
+C0164,Aarav Nair,user164@example.com,9486777550,Lucknow,25,,24.59,Month-to-month,2,Yes,North,escalated,T00164
+C0109,Diya Gupta,user109@example.com,9366570563,Surat,38,10,31.94,Two year,0,No,North,,T00109
+C0103,Aarav Sharma,user103@example.com,9947493681,Surat,58,54,60.23,Two year,8,Yes,North,,T00103
+C0101,Kavya Nair,user101@example.com,9793819512,Mumbai,68,64,44.11,Two year,9,No,North,,T00101
+C0161,Ananya Joshi,user161@example.com,9750294914,Delhi,75,,31.77,Month-to-month,1,Yes,North,requested callback,T00161
+C0170,Diya Verma,user170@example.com,9592949064,Kochi,46,,51.61,One year,0,No,North,escalated,T00170
+C0134,Arjun Bose,user134@example.com,9314399191,Pune,,38,67.36,Month-to-month,4,Yes,North,requested callback,T00134
+C0113,Vivaan Sharma,user113@example.com,9348541776,Surat,41,11,70.54,Two year,6,No,North,"=HYPERLINK(""http://example.com"",""click"")",T00113
+C0053,Diya Reddy,user53@example.com,9422660441,Indore,,23,62.72,One year,0,Yes,North,"=HYPERLINK(""http://example.com"",""click"")",T00053
+C0105,Aarav Iyer,user105@example.com,9192570281,Surat,,8,94.17,Two year,2,No,North,,T00105
+C0002,Meera Verma,user2@example.com,9863860982,Pune,66,58,34.73,One year,1,Yes,North,"=HYPERLINK(""http://example.com"",""click"")",T00002
+C0099,Kavya Joshi,user99@example.com,9837194815,Kochi,23,18,78.96,One year,5,Yes,North,called twice,T00099
+C0039,Aditya Reddy,user39@example.com,9999371401,Delhi,20,51,38.63,Two year,4,,North,escalated,T00039
+C0023,Rohan Verma,user23@example.com,9839393192,Mumbai,44,27,34.37,Two year,5,Yes,North,"=HYPERLINK(""http://example.com"",""click"")",T00023
+C0177,Meera Nair,user177@example.com,9853223780,Lucknow,53,26,91.44,Two year,5,Yes,North,called twice,T00177
+C0102,Ishaan Gupta,user102@example.com,9241715543,Surat,54,70,96.27,Month-to-month,0,,North,called twice,T00102
+C0112,Ishaan Sharma,user112@example.com,9914893975,Surat,64,27,43.82,One year,0,Yes,North,requested callback,T00112
+C0008,Arjun Gupta,user8@example.com,9243247463,Mumbai,39,23,88.47,Two year,7,Yes,North,,T00008
+C0145,Kavya Verma,user145@example.com,9831405402,Mumbai,49,23,67.46,Two year,5,Yes,North,requested callback,T00145
+C0060,Rohan Patel,user60@example.com,9886808192,Lucknow,64,24,74.21,Two year,0,Yes,North,,T00060
+C0021,Vivaan Khan,user21@example.com,9788255012,Delhi,55,44,76.36,Month-to-month,1,No,North,escalated,T00021
+C0073,Arjun Joshi,user73@example.com,9309968304,Kochi,,51,82.02,One year,7,Yes,North,escalated,T00073
+C0026,Meera Bose,user26@example.com,9358480413,Jaipur,21,,108.23,Two year,7,,North,,T00026
+C0131,Rohan Verma,user131@example.com,9958128631,Mumbai,38,14,37.01,One year,2,Yes,North,,T00131
+C0125,Meera Bose,user125@example.com,9100733897,Lucknow,30,44,111.88,One year,0,No,North,called twice,T00125
+C0004,Rohan Patel,user4@example.com,9914799481,Kochi,18,3,103.5,Two year,9,Yes,North,requested callback,T00004
+C0139,Vivaan Reddy,user139@example.com,9697391512,Surat,72,59,21.24,Two year,9,Yes,North,,T00139
+C0093,Aarav Verma,user93@example.com,9884832186,Kochi,62,9,59.77,One year,3,Yes,North,requested callback,T00093
+C0094,Ishaan Khan,user94@example.com,9720551525,Delhi,49,7,82.62,One year,0,No,North,"=HYPERLINK(""http://example.com"",""click"")",T00094
+C0090,Arjun Reddy,user90@example.com,9278221407,Delhi,70,8,73.23,Two year,8,No,North,requested callback,T00090
+C0054,Meera Gupta,user54@example.com,9847655456,Surat,37,69,104.93,One year,2,Yes,North,escalated,T00054
+C0036,Rohan Iyer,user36@example.com,9316968866,Indore,62,14,78.68,Month-to-month,0,Yes,North,called twice,T00036
+C0017,Ananya Patel,user17@example.com,9864299201,Delhi,50,26,43.67,One year,0,Yes,North,"=HYPERLINK(""http://example.com"",""click"")",T00017
+C0007,Meera Khan,user7@example.com,9121833792,Surat,20,48,21.62,Month-to-month,5,Yes,North,,T00007
+C0127,Aditya Khan,user127@example.com,9844704803,Lucknow,55,49,88.85,Month-to-month,2,Yes,North,escalated,T00127
+C0089,Diya Nair,user89@example.com,9134607126,Kochi,73,57,31.74,Month-to-month,3,Yes,North,requested callback,T00089
+C0005,Diya Nair,user5@example.com,9230833665,Mumbai,58,59,103.67,One year,9,Yes,North,escalated,T00005
+C0135,Vivaan Khan,user135@example.com,9516104074,Delhi,42,58,63.97,One year,3,Yes,North,called twice,T00135
+C0003,Ishaan Sharma,user3@example.com,9545492166,Mumbai,41,11,22.82,Month-to-month,5,Yes,North,requested callback,T00003
+C0075,Kavya Gupta,user75@example.com,9222286118,Jaipur,52,71,9999.0,Two year,7,Yes,North,requested callback,T00075
+C0162,Meera Iyer,user162@example.com,9484315640,Surat,20,27,68.07,Month-to-month,0,No,North,,T00162
+C0030,Arjun Gupta,user30@example.com,9644725317,Kochi,37,3,87.38,One year,9,Yes,North,,T00030
+C0108,Diya Khan,user108@example.com,9102757916,Mumbai,18,61,112.02,Month-to-month,0,Yes,North,"=HYPERLINK(""http://example.com"",""click"")",T00108
+C0064,Ananya Verma,user64@example.com,9801943382,Mumbai,,71,83.67,Two year,2,No,North,requested callback,T00064
+C0044,Vivaan Nair,user44@example.com,9494647257,Jaipur,26,59,80.57,One year,8,Yes,North,called twice,T00044
+C0087,Rohan Patel,user87@example.com,9188766909,Mumbai,32,36,48.87,One year,9,Yes,North,escalated,T00087
+C0010,Ananya Gupta,user10@example.com,9938422254,Mumbai,39,48,60.0,One year,6,Yes,North,"=HYPERLINK(""http://example.com"",""click"")",T00010
+C0056,Kavya Joshi,user56@example.com,9747382621,Mumbai,30,72,40.89,One year,4,,North,called twice,T00056
+C0091,Ananya Joshi,user91@example.com,9387057426,Pune,66,8,106.7,Month-to-month,2,Yes,North,called twice,T00091
+C0168,Diya Gupta,user168@example.com,9657379037,Pune,64,45,84.14,Month-to-month,8,Yes,North,,T00168
+C0055,Kavya Reddy,user55@example.com,9698382096,Delhi,34,11,104.71,Month-to-month,8,Yes,North,requested callback,T00055
+C0117,Aarav Reddy,user117@example.com,9585547305,Jaipur,,,32.15,Month-to-month,3,No,North,requested callback,T00117
+C0027,Kavya Patel,user27@example.com,9383975609,Lucknow,41,,76.18,One year,8,Yes,North,"=HYPERLINK(""http://example.com"",""click"")",T00027
+C0009,Rohan Sharma,user9@example.com,9415081566,Jaipur,,6,51.01,One year,8,,North,called twice,T00009
+C0001,Arjun Bose,user1@example.com,9595725097,Indore,50,21,100.13,Month-to-month,4,No,North,requested callback,T00001
+C0074,Aditya Nair,user74@example.com,9444311586,Jaipur,29,41,89.5,One year,9,Yes,North,requested callback,T00074
+C0069,Vivaan Joshi,user69@example.com,9417161302,Jaipur,23,49,83.39,Two year,6,Yes,North,,T00069
+C0022,Ananya Iyer,user22@example.com,9923515952,Surat,19,70,115.67,One year,3,Yes,North,requested callback,T00022
+C0006,Diya Patel,user6@example.com,9412750915,Surat,,54,86.82,Two year,5,No,North,escalated,T00006
+C0152,Ananya Khan,user152@example.com,9919177195,Delhi,75,12,42.33,One year,6,Yes,North,requested callback,T00152
+C0122,Ishaan Joshi,user122@example.com,9335171142,Mumbai,67,61,96.68,Month-to-month,2,No,North,requested callback,T00122
+C0096,Aditya Sharma,user96@example.com,9525568516,Indore,66,12,20.11,One year,1,No,North,"=HYPERLINK(""http://example.com"",""click"")",T00096
+C0025,Diya Patel,user25@example.com,9973465185,Lucknow,64,21,71.47,One year,4,Yes,North,"=HYPERLINK(""http://example.com"",""click"")",T00025
+C0118,Vivaan Joshi,user118@example.com,9729340221,Indore,22,,110.25,One year,2,No,North,requested callback,T00118
+C0005,Diya Nair,user5@example.com,9230833665,Mumbai,58,59,103.67,One year,9,Yes,North,escalated,T00005
+C0063,Aditya Verma,user63@example.com,9203416251,Delhi,57,46,59.69,One year,6,Yes,North,called twice,T00063
+C0128,Kavya Joshi,user128@example.com,9134770706,Delhi,69,29,30.41,One year,2,Yes,North,requested callback,T00128
+C0111,Rohan Gupta,user111@example.com,9735323297,Kochi,67,70,44.51,Month-to-month,6,No,North,,T00111
+C0148,Ananya Iyer,user148@example.com,9601113183,Indore,70,14,9999.0,Two year,5,Yes,North,requested callback,T00148
+C0133,Meera Khan,user133@example.com,9384825874,Indore,24,,103.99,Month-to-month,0,Yes,North,requested callback,T00133
+C0067,Ishaan Reddy,user67@example.com,9911329267,Delhi,62,65,54.59,Month-to-month,6,Yes,North,escalated,T00067
+C0008,Arjun Gupta,user8@example.com,9243247463,Mumbai,39,23,88.47,Two year,7,Yes,North,,T00008
+C0037,Aarav Verma,user37@example.com,9543778963,Lucknow,24,18,9999.0,Two year,2,Yes,North,"=HYPERLINK(""http://example.com"",""click"")",T00037
+C0070,Ananya Bose,user70@example.com,9486458467,Indore,,,75.7,Two year,6,No,North,escalated,T00070
+C0033,Ishaan Bose,user33@example.com,9664226794,Surat,29,69,55.43,Two year,4,Yes,North,called twice,T00033
+C0165,Ananya Verma,user165@example.com,9500099988,Lucknow,43,59,58.57,One year,6,Yes,North,,T00165
+C0129,Ishaan Patel,user129@example.com,9783100341,Pune,60,43,46.52,Month-to-month,1,Yes,North,,T00129
+C0049,Kavya Verma,user49@example.com,9833076128,Delhi,40,,59.31,Month-to-month,3,Yes,North,requested callback,T00049
+C0149,Ananya Verma,user149@example.com,9617262695,Pune,35,36,91.11,Two year,4,No,North,called twice,T00149
+C0088,Meera Verma,user88@example.com,9714947037,Pune,52,47,95.68,Two year,7,Yes,North,,T00088
+C0006,Diya Patel,user6@example.com,9412750915,Surat,,54,86.82,Two year,5,No,North,escalated,T00006
+C0032,Vivaan Iyer,user32@example.com,9120333847,Kochi,27,27,97.5,One year,0,Yes,North,escalated,T00032
+C0172,Rohan Gupta,user172@example.com,9701457391,Kochi,41,15,85.89,Month-to-month,5,Yes,North,requested callback,T00172
+C0079,Diya Bose,user79@example.com,9501707828,Surat,61,65,119.77,One year,1,Yes,North,,T00079
+C0141,Rohan Sharma,user141@example.com,9284898049,Indore,57,52,9999.0,One year,3,No,North,requested callback,T00141
+C0157,Diya Gupta,user157@example.com,9435106513,Delhi,,40,102.38,One year,4,Yes,North,escalated,T00157
+C0173,Meera Khan,user173@example.com,9501461715,Pune,,18,94.25,One year,1,Yes,North,,T00173
+C0138,Aditya Patel,user138@example.com,9327515325,Jaipur,45,,40.19,Two year,2,Yes,North,,T00138
+C0086,Aditya Gupta,user86@example.com,9584258607,Mumbai,18,25,116.38,Two year,7,Yes,North,"=HYPERLINK(""http://example.com"",""click"")",T00086
+C0015,Aarav Patel,user15@example.com,9635844374,Surat,25,34,41.46,Two year,4,Yes,North,called twice,T00015
+C0147,Aarav Bose,user147@example.com,9242071170,Delhi,18,40,90.94,One year,6,Yes,North,"=HYPERLINK(""http://example.com"",""click"")",T00147
+C0084,Vivaan Gupta,user84@example.com,9477940931,Kochi,70,39,79.02,Two year,2,Yes,North,,T00084
+C0116,Aditya Nair,user116@example.com,9987325945,Mumbai,72,12,116.84,One year,8,No,North,called twice,T00116
+C0106,Aditya Bose,user106@example.com,9472271797,Indore,26,35,31.81,Month-to-month,5,Yes,North,,T00106
+C0153,Arjun Nair,user153@example.com,9597959181,Pune,73,10,39.45,Month-to-month,6,Yes,North,called twice,T00153
+C0061,Aarav Sharma,user61@example.com,9542802779,Delhi,32,,41.87,One year,5,No,North,escalated,T00061
+C0169,Aditya Khan,user169@example.com,9603895158,Kochi,22,42,117.01,Month-to-month,8,Yes,North,"=HYPERLINK(""http://example.com"",""click"")",T00169
+C0080,Vivaan Patel,user80@example.com,9474015041,Indore,68,62,29.76,Two year,7,Yes,North,,T00080
+C0156,Kavya Bose,user156@example.com,9511582876,Mumbai,,48,109.2,Two year,3,,North,called twice,T00156
+C0123,Meera Sharma,user123@example.com,9920392140,Jaipur,69,23,79.25,Two year,5,,North,requested callback,T00123
+C0038,Rohan Iyer,user38@example.com,9911653317,Indore,59,,85.23,Month-to-month,8,Yes,North,,T00038
+C0047,Aarav Khan,user47@example.com,9596474925,Indore,43,1,77.83,Month-to-month,6,Yes,North,,T00047
+C0121,Diya Khan,user121@example.com,9367520363,Mumbai,68,62,68.47,Two year,8,Yes,North,,T00121
+C0043,Ananya Joshi,user43@example.com,9876189202,Mumbai,41,8,66.54,Month-to-month,6,Yes,North,requested callback,T00043
+C0146,Vivaan Nair,user146@example.com,9129474736,Surat,,28,84.74,Two year,3,Yes,North,,T00146
+C0028,Meera Nair,user28@example.com,9986171278,Pune,24,44,56.56,Month-to-month,3,Yes,North,,T00028
+C0174,Kavya Iyer,user174@example.com,9590749409,Jaipur,24,6,103.75,Two year,1,Yes,North,escalated,T00174
+C0029,Aarav Sharma,user29@example.com,9247141682,Lucknow,51,66,113.14,One year,2,Yes,North,requested callback,T00029
+C0175,Meera Patel,user175@example.com,9635613177,Mumbai,21,56,68.29,Two year,2,Yes,North,called twice,T00175
+C0012,Kavya Patel,user12@example.com,9840629322,Kochi,20,46,63.49,Two year,0,No,North,requested callback,T00012
+C0104,Ananya Verma,user104@example.com,9649009234,Jaipur,27,51,96.32,Two year,1,Yes,North,called twice,T00104
+C0003,Ishaan Sharma,user3@example.com,9545492166,Mumbai,41,11,22.82,Month-to-month,5,Yes,North,requested callback,T00003
+C0041,Aditya Bose,user41@example.com,9796091085,Indore,18,38,95.73,Month-to-month,9,Yes,North,"=HYPERLINK(""http://example.com"",""click"")",T00041
+C0130,Aarav Reddy,user130@example.com,9570535289,Surat,74,49,57.53,One year,9,Yes,North,called twice,T00130
+C0018,Meera Patel,user18@example.com,9757074545,Pune,,62,96.92,Two year,1,No,North,,T00018
+C0160,Aarav Sharma,user160@example.com,9840613153,Pune,42,,90.19,Month-to-month,0,Yes,North,escalated,T00160
+C0057,Vivaan Bose,user57@example.com,9360482447,Jaipur,33,37,73.37,One year,4,Yes,North,"=HYPERLINK(""http://example.com"",""click"")",T00057
+C0082,Aditya Patel,user82@example.com,9787708952,Surat,65,26,62.96,Month-to-month,3,No,North,,T00082
+C0019,Rohan Bose,user19@example.com,9830261466,Lucknow,71,24,32.9,Two year,0,Yes,North,requested callback,T00019
+C0092,Kavya Bose,user92@example.com,9252655630,Indore,42,12,94.98,Two year,5,Yes,North,escalated,T00092
+C0126,Vivaan Khan,user126@example.com,9491797490,Pune,60,13,52.26,Month-to-month,6,Yes,North,requested callback,T00126
+C0078,Aarav Joshi,user78@example.com,9792596980,Surat,39,56,29.86,Month-to-month,8,Yes,North,escalated,T00078
+C0179,Ananya Reddy,user179@example.com,9967910655,Mumbai,19,7,39.99,Month-to-month,4,Yes,North,,T00179
+C0083,Arjun Verma,user83@example.com,9958459117,Delhi,30,34,68.95,Two year,5,Yes,North,escalated,T00083
+C0144,Kavya Patel,user144@example.com,9938073130,Mumbai,74,8,65.64,One year,3,Yes,North,escalated,T00144
+C0167,Rohan Bose,user167@example.com,9221265692,Surat,22,41,9999.0,Two year,8,Yes,North,escalated,T00167
+C0040,Arjun Verma,user40@example.com,9459748735,Indore,59,64,33.42,Two year,7,Yes,North,requested callback,T00040
+C0120,Ananya Bose,user120@example.com,9259591761,Mumbai,57,38,108.28,One year,0,No,North,"=HYPERLINK(""http://example.com"",""click"")",T00120
+C0085,Aditya Gupta,user85@example.com,9844571822,Delhi,44,50,68.67,Two year,2,Yes,North,called twice,T00085
+C0002,Meera Verma,user2@example.com,9863860982,Pune,66,58,34.73,One year,1,Yes,North,"=HYPERLINK(""http://example.com"",""click"")",T00002
+C0066,Aditya Gupta,user66@example.com,9116812751,Jaipur,66,51,49.93,Two year,3,Yes,North,escalated,T00066
+C0042,Meera Gupta,user42@example.com,9193133974,Surat,29,62,44.8,One year,6,Yes,North,requested callback,T00042
+C0034,Ananya Khan,user34@example.com,9420511037,Jaipur,37,27,68.9,One year,5,Yes,North,requested callback,T00034
+C0068,Arjun Joshi,user68@example.com,9525956648,Lucknow,,58,55.58,One year,6,No,North,"=HYPERLINK(""http://example.com"",""click"")",T00068
+C0143,Arjun Verma,user143@example.com,9301794412,Kochi,70,63,106.72,Month-to-month,8,Yes,North,escalated,T00143
+C0072,Aditya Patel,user72@example.com,9388749542,Indore,27,,62.11,One year,1,Yes,North,"=HYPERLINK(""http://example.com"",""click"")",T00072
+C0110,Kavya Verma,user110@example.com,9599391065,Indore,37,71,56.89,One year,9,Yes,North,called twice,T00110
+C0011,Ishaan Khan,user11@example.com,9386389162,Pune,23,24,52.12,Month-to-month,5,Yes,North,escalated,T00011
+C0097,Aarav Sharma,user97@example.com,9846891707,Lucknow,73,17,42.89,Month-to-month,1,No,North,requested callback,T00097
+C0031,Arjun Bose,user31@example.com,9385111130,Jaipur,55,68,81.97,One year,2,Yes,North,escalated,T00031
+C0132,Ishaan Joshi,user132@example.com,9758896006,Kochi,45,22,63.42,Month-to-month,1,Yes,North,"=HYPERLINK(""http://example.com"",""click"")",T00132
+C0045,Diya Joshi,user45@example.com,9945432844,Pune,51,10,31.22,Two year,8,No,North,called twice,T00045
+C0048,Vivaan Bose,user48@example.com,9134075063,Indore,67,,92.93,One year,5,Yes,North,"=HYPERLINK(""http://example.com"",""click"")",T00048
+C0020,Aditya Patel,user20@example.com,9446454337,Jaipur,51,11,83.51,Two year,4,No,North,escalated,T00020
+C0046,Ishaan Khan,user46@example.com,9574422684,Pune,63,12,64.55,Month-to-month,7,No,North,escalated,T00046
+C0115,Aditya Verma,user115@example.com,9276496293,Kochi,44,,97.03,One year,4,Yes,North,,T00115
+C0076,Vivaan Reddy,user76@example.com,9822604249,Kochi,37,20,98.91,Month-to-month,7,Yes,North,"=HYPERLINK(""http://example.com"",""click"")",T00076
+C0050,Rohan Khan,user50@example.com,9555404004,Surat,33,20,113.74,Two year,1,No,North,escalated,T00050
+C0051,Aarav Iyer,user51@example.com,9321278458,Pune,,,90.33,Month-to-month,3,Yes,North,called twice,T00051
+C0155,Ishaan Sharma,user155@example.com,9105061082,Kochi,66,21,96.36,Month-to-month,2,Yes,North,"=HYPERLINK(""http://example.com"",""click"")",T00155
+C0140,Kavya Patel,user140@example.com,9259128258,Pune,54,37,108.01,One year,4,Yes,North,escalated,T00140
+C0151,Diya Gupta,user151@example.com,9880126986,Jaipur,58,46,104.54,Two year,8,No,North,called twice,T00151
+C0095,Rohan Sharma,user95@example.com,9559346003,Jaipur,26,39,113.27,One year,1,Yes,North,requested callback,T00095
+C0166,Aditya Sharma,user166@example.com,9271149511,Pune,55,57,57.98,One year,9,No,North,called twice,T00166
+C0163,Arjun Bose,user163@example.com,9260142678,Pune,22,13,84.43,One year,4,,North,called twice,T00163
+C0058,Rohan Verma,user58@example.com,9962017778,Kochi,38,48,24.57,Month-to-month,2,No,North,escalated,T00058
+C0114,Aditya Iyer,user114@example.com,9413184748,Indore,69,42,47.2,Month-to-month,3,No,North,,T00114
+C0159,Diya Sharma,user159@example.com,9733177858,Delhi,63,5,84.03,Two year,9,No,North,,T00159
+C0052,Meera Iyer,user52@example.com,9910015485,Mumbai,36,41,97.25,One year,3,Yes,North,escalated,T00052
+C0065,Arjun Verma,user65@example.com,9667106600,Mumbai,75,61,112.42,Two year,4,Yes,North,,T00065
+C0004,Rohan Patel,user4@example.com,9914799481,Kochi,18,3,103.5,Two year,9,Yes,North,requested callback,T00004
+C0014,Arjun Patel,user14@example.com,9829137330,Kochi,41,10,72.95,One year,5,Yes,North,,T00014
+C0142,Ishaan Sharma,user142@example.com,9462780939,Indore,71,13,42.8,One year,7,Yes,North,"=HYPERLINK(""http://example.com"",""click"")",T00142
+C0081,Aarav Gupta,user81@example.com,9795752405,Pune,28,32,75.19,One year,8,Yes,North,"=HYPERLINK(""http://example.com"",""click"")",T00081
+C0176,Vivaan Reddy,user176@example.com,9806008664,Lucknow,42,32,116.36,One year,7,Yes,North,escalated,T00176
+C0107,Ananya Joshi,user107@example.com,9773808249,Pune,50,64,36.69,Month-to-month,4,Yes,North,,T00107
+C0100,Diya Nair,user100@example.com,9792156071,Pune,56,37,89.05,Two year,4,No,North,called twice,T00100
+C0098,Aditya Reddy,user98@example.com,9930496866,Delhi,61,,20.85,Two year,2,Yes,North,called twice,T00098
+C0013,Meera Patel,user13@example.com,9133436988,Delhi,61,5,43.6,Two year,5,Yes,North,,T00013
+C0171,Meera Sharma,user171@example.com,9986812783,Pune,57,66,85.46,One year,5,,North,called twice,T00171
+C0178,Meera Khan,user178@example.com,9845511804,Lucknow,66,62,114.27,Two year,6,Yes,North,escalated,T00178
